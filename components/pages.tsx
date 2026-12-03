@@ -447,6 +447,23 @@ async function CategoryPage({ lang, slug, cats }: { lang: Lang; slug: string; ca
         price: p.show_price && p.price != null ? money(p.price, lang) : undefined,
       }))
     : d.products.map(([name, spec, unit], i) => ({ name, spec, unit, image: prodArt(slug, i) }));
+  // A section with no products of its own (e.g. /spc-flooring/) previews up to 12 products of each sub-section,
+  // so the page shows real models like the shops that rank for it, each linked to its sub-section page.
+  type CP = P & { href: string; from: string };
+  const childProducts: CP[] = products.length || !children.length ? [] : (await Promise.all(children.map(async (ch): Promise<CP[]> => {
+    const rows = await getProducts(ch.slug);
+    const cd = ch[lang];
+    const href = upath(lang, ch.slug);
+    const list: CP[] = rows && rows.length
+      ? rows.map((p) => ({
+          name: lang === "ar" ? p.name_ar : p.name_en || p.name_ar,
+          spec: (lang === "ar" ? p.spec_ar : p.spec_en || p.spec_ar) || "",
+          unit: (lang === "ar" ? p.unit_ar : p.unit_en || p.unit_ar) || "",
+          image: p.image_url || catArt(ch.slug), href, from: cd.nav,
+        }))
+      : cd.products.map(([name, spec, unit], i) => ({ name, spec, unit, image: prodArt(ch.slug, i), href, from: cd.nav }));
+    return list.slice(0, 12);
+  }))).flat();
   const url = D + upath(lang, slug);
   const schemas: object[] = [orgSchema(lang)];
   // Google requires a price on Product offers; list unpriced items by name only.
@@ -497,6 +514,19 @@ async function CategoryPage({ lang, slug, cats }: { lang: Lang; slug: string; ca
             </article>
           ))}
         </div></section>
+      )}
+      {childProducts.length > 0 && (
+        <section className="wrap" id="catalog"><h2>{lang === "ar" ? `موديلات ${d.nav} المتاحة` : `${d.nav}: available models`}</h2><div className="cards">
+          {childProducts.map((p, i) => (
+            <article className="card prod" key={i}>
+              {p.image && <img className="pimg" src={p.image} alt={`${p.name} - ${p.from}`} width={800} height={600} loading="lazy" decoding="async" />}
+              <h3>{p.name}</h3><p>{p.spec}</p>
+              <div className="pfoot"><Link className="unit" href={p.href}>{p.from}</Link><a className="btn sm" href="#quote" data-quote={p.name}>{t.quote}</a></div>
+            </article>
+          ))}
+        </div>
+          {children.map((ch) => <p className="cta-line" key={ch.slug}><Link href={upath(lang, ch.slug)}>{lang === "ar" ? `كل موديلات ${ch[lang].nav} ←` : `All ${ch[lang].nav} models →`}</Link></p>)}
+        </section>
       )}
       {gal && (
         <section className="wrap" id="models"><h2>{lang === "ar" ? gal.title_ar : gal.title_en}</h2>
