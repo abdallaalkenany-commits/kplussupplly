@@ -22,7 +22,11 @@
   "plumbing/albedo-sinks": "/img/ph/cat/plumbing-albedo-sinks.webp",
   "plumbing/quartz": "/img/ph/cat/plumbing-quartz.webp",
   "doors/accessories": "/img/ph/cat/doors-accessories.webp",
-  "wpc/flooring": "/img/ph/cat/wpc.webp"
+  "wpc/flooring": "/img/ph/cat/wpc.webp",
+  "cement-bricks/solid": "/img/ph/cat/cement-bricks.webp",
+  "cement-bricks/hollow": "/img/ph/cat/cement-bricks.webp",
+  "cement-bricks/interlock": "/img/ph/cat/cement-bricks.webp",
+  "crushed-stone": "/img/ph/cat/crushed-stone.webp"
  },
  "prod": {
   "cement": [
@@ -115,6 +119,18 @@
    "/img/ph/p/wpc-0.webp",
    "/img/ph/p/wpc-0.webp",
    null
+  ],
+  "cement-bricks/interlock": [
+   null,
+   null,
+   null,
+   "/img/ph/p/cement-bricks-4.webp"
+  ],
+  "crushed-stone": [
+   "/img/ph/p/crushed-stone-0.webp",
+   "/img/ph/p/crushed-stone-1.webp",
+   "/img/ph/p/crushed-stone-2.webp",
+   "/img/ph/p/crushed-stone-3.webp"
   ]
  }
 }
