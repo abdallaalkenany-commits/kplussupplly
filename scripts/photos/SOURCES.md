@@ -55,3 +55,25 @@ Every image is 800x600 WebP with the K Plus mark. 'Own photo' = K Plus project, 
 | p/wpc-2.webp | Own photo |
 | p/wpc-3.webp | Pexels licence (free for commercial use; attribution not required) — https://www.pexels.com/photo/33287940/ |
 | p/wpc-4.webp | Own photo |
+| cat/uv-marble-panels.webp | Manufacturer catalogue photo, received for product marketing (Dec 2026) |
+| cat/spc-flooring-wood-look.webp | Manufacturer catalogue photo, received for product marketing (Dec 2026) |
+| cat/wpc-fluted-panels.webp | Manufacturer catalogue photo, received for product marketing (Dec 2026) |
+| cat/shower-enclosures.webp | Manufacturer catalogue photo, received for product marketing (Dec 2026) |
+| cat/pvc-foam-board.webp | Manufacturer catalogue photo, received for product marketing (Dec 2026) |
+| p/uv-marble-grey.webp | Manufacturer catalogue photo, received for product marketing (Dec 2026) |
+| p/uv-marble-gold.webp | Manufacturer catalogue photo, received for product marketing (Dec 2026) |
+| p/uv-marble-bookmatch.webp | Manufacturer catalogue photo, received for product marketing (Dec 2026) |
+| p/spc-natural-oak.webp | Manufacturer catalogue photo, received for product marketing (Dec 2026) |
+| p/spc-warm-oak.webp | Manufacturer catalogue photo, received for product marketing (Dec 2026) |
+| p/spc-light-oak.webp | Manufacturer catalogue photo, received for product marketing (Dec 2026) |
+| p/spc-grey-oak.webp | Manufacturer catalogue photo, received for product marketing (Dec 2026) |
+| p/wpc-fluted-walnut.webp | Manufacturer catalogue photo, received for product marketing (Dec 2026) |
+| p/wpc-fluted-teak.webp | Manufacturer catalogue photo, received for product marketing (Dec 2026) |
+| p/wpc-fluted-oak.webp | Manufacturer catalogue photo, received for product marketing (Dec 2026) |
+| p/wpc-fluted-bedroom.webp | Manufacturer catalogue photo, received for product marketing (Dec 2026) |
+| p/shower-rect.webp | Manufacturer catalogue photo, received for product marketing (Dec 2026) |
+| p/shower-corner.webp | Manufacturer catalogue photo, received for product marketing (Dec 2026) |
+| p/shower-door.webp | Manufacturer catalogue photo, received for product marketing (Dec 2026) |
+| p/pvc-foam-vanity.webp | Manufacturer catalogue photo, received for product marketing (Dec 2026) |
+| p/pvc-foam-cabinets.webp | Manufacturer catalogue photo, received for product marketing (Dec 2026) |
+| p/pvc-foam-cnc.webp | Manufacturer catalogue photo, received for product marketing (Dec 2026) |
